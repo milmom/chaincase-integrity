@@ -5,3 +5,9 @@ def test_hash_file():
 
 def test_hash_file_on_empty_file():
   assert hash_file('empty.txt') == 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+
+def test_hash_file():
+  assert verify_file('abc.txt', 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad' ) == 'MATCH'
+
+def test_hash_file():
+  assert verify_file('abc.txt', 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015a' ) == 'MISMATCH'
