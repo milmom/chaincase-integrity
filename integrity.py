@@ -15,7 +15,8 @@ def hash_file(path):
 
 def verify_file(path, baseline_hash):
   file_digest = hash_file(path)
-  if file_digest == baseline_hash:
+  all_cases = baseline_hash.lower()
+  if file_digest == all_cases:
     return('MATCH')
   else:
     return('MISMATCH')
