@@ -9,7 +9,7 @@ def hash_file(path):
         break
 
       h.update(chunk)
-      digest = h.hexdigest()
+    digest = h.hexdigest()
   
   return digest
       
