@@ -11,3 +11,6 @@ def test_verify_file_MATCH():
 
 def test_verify_file_MISMATCH():
   assert verify_file('abc.txt', 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015a' ) == 'MISMATCH'
+
+def test_verify_file_UPPER():
+  assert verify_file('abc.txt', 'BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD') == 'MATCH'
