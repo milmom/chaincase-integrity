@@ -12,4 +12,11 @@ def hash_file(path):
     digest = h.hexdigest()
   
   return digest
-      
+
+def verify_file(path, baseline_hash):
+  file_digest = hash_file(path)
+  if file_digest == baseline_hash:
+    return('MATCH')
+  else:
+    return('MISMATCH')
+  
