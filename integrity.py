@@ -11,5 +11,5 @@ def hash_file(path):
       h.update(chunk)
       digest = h.hexdigest()
   
-  return digest
+      return digest
       
