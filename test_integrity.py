@@ -16,7 +16,7 @@ def test_verify_file_UPPER():
   assert verify_file('abc.txt', 'BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD') == 'MATCH'
 
 def test_verify_file_no_file():
-  assert verify_file('Jamil is the freaking GOAT!', 'eome') == "UNAVAILABLE"
+  assert verify_file('missing.txt', 'eome') == "UNAVAILABLE"
 
 def test_verify_file_folder_input():
   assert verify_file('.', 'eome') == "ERROR"
