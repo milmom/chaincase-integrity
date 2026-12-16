@@ -28,7 +28,7 @@ def test_append_event():
 
   assert len(log) == 2
   assert upload['prev_hash'] == "0" * 64
-  assert transfer['prev_hash'] == "0" * 64
+  assert upload['hash'] == transfer['prev_hash']
   
   
   
