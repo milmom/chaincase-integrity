@@ -43,6 +43,6 @@ def append_event(log, event):
 
   return entry
 
-return 
+
     
   
